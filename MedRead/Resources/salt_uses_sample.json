@@ -1,0 +1,82 @@
+[
+  {
+    "salt": "Paracetamol",
+    "uses": "Paracetamol is commonly used to relieve mild to moderate pain (such as headache, body ache, toothache) and to reduce fever.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Ibuprofen",
+    "uses": "Ibuprofen is used to reduce fever and to relieve pain and inflammation, such as from headaches, muscle aches, and arthritis.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Amoxicillin",
+    "uses": "Amoxicillin is an antibiotic used to treat certain bacterial infections. It does not work against colds or flu. Complete the full course as directed.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Azithromycin",
+    "uses": "Azithromycin is an antibiotic used to treat certain bacterial infections of the chest, throat, and skin.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Pantoprazole",
+    "uses": "Pantoprazole reduces the amount of acid the stomach makes. It is used for acidity, heartburn, and related stomach conditions.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Omeprazole",
+    "uses": "Omeprazole reduces stomach acid and is used for heartburn, acidity, and ulcers.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Metformin",
+    "uses": "Metformin is used to help control high blood sugar in people with type 2 diabetes, alongside diet and exercise.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Telmisartan",
+    "uses": "Telmisartan is used to treat high blood pressure. Controlling blood pressure helps protect the heart and kidneys.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Amlodipine",
+    "uses": "Amlodipine is used to treat high blood pressure and certain types of chest pain (angina).",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Aspirin",
+    "uses": "Aspirin is used to relieve mild pain and fever. In low doses, a doctor may advise it to help prevent blood clots.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Atorvastatin",
+    "uses": "Atorvastatin is used to lower cholesterol and reduce the risk of heart problems, alongside a healthy diet.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Levothyroxine",
+    "uses": "Levothyroxine replaces thyroid hormone in people whose thyroid does not make enough (hypothyroidism).",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Cetirizine",
+    "uses": "Cetirizine is an antihistamine used to relieve allergy symptoms such as sneezing, runny nose, and itching.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Fexofenadine",
+    "uses": "Fexofenadine is an antihistamine used to relieve allergy symptoms such as sneezing and itching.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Montelukast",
+    "uses": "Montelukast is used to help prevent asthma symptoms and to relieve symptoms of allergies.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  },
+  {
+    "salt": "Cefixime",
+    "uses": "Cefixime is an antibiotic used to treat certain bacterial infections. Complete the full course as directed.",
+    "source": "SAMPLE DATA (illustrative). Replace with an authoritative source such as MedlinePlus before release."
+  }
+]

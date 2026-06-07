@@ -1,0 +1,152 @@
+/* MedRead — English (base) */
+
+/* Tabs */
+"tab_read" = "Read";
+"tab_cabinet" = "Cabinet";
+"tab_reminders" = "Reminders";
+"tab_settings" = "Settings";
+
+/* Disclaimer / privacy */
+"not_medical_advice_disclaimer" = "This is not medical advice and not a substitute for a doctor or pharmacist. Always confirm with a professional.";
+"privacy_note" = "Your photos, medicines, and reminders stay on your phone. MedRead works fully offline.";
+"sample_data_note" = "Medicine information shown is sample data for demonstration. Replace with an authoritative source before relying on it.";
+
+/* Reading — scan */
+"scan_instruction" = "Point at the medicine and tap anywhere";
+"a11y_capture" = "Capture and read the medicine";
+"a11y_capture_hint" = "Double tap to take a picture of the medicine and read it aloud.";
+"reading_label" = "Reading…";
+"camera_unavailable" = "The camera is not available on this device.";
+"camera_denied" = "MedRead needs camera access to read your medicine. Please allow it in Settings.";
+"open_settings" = "Open Settings";
+"try_again" = "Try again";
+"error_capture" = "Could not take the picture. Please try again.";
+"error_no_text" = "No readable text was found. Move closer, steady your hand, and try again in good light.";
+
+/* Reading — fields */
+"field_name" = "Medicine";
+"field_name_unknown" = "Could not read the name";
+"field_salt" = "Active ingredient";
+"field_strength" = "Strength";
+"field_expiry" = "Expiry";
+"field_expired" = "Expired";
+"field_batch" = "Batch number";
+"field_manufacturer" = "Made by";
+"field_form" = "Form";
+"field_notes" = "Notes";
+
+/* Confidence */
+"confidence_uncertain" = "Not sure";
+"confidence_uncertain_note" = "Not read reliably — please check this carefully.";
+
+/* Uses */
+"uses_title" = "What is it used for";
+"source_label" = "Source:";
+"sample_data_badge" = "Sample data";
+"uses_unknown" = "No information is available for this medicine yet.";
+"side_effects_title" = "Common side effects";
+"therapeutic_class" = "Type";
+
+/* Result actions */
+"repeat_reading" = "Repeat";
+"save_to_cabinet" = "Save to cabinet";
+"saved_confirmation" = "Saved";
+"set_a_reminder" = "Set a reminder";
+"scan_again" = "Scan again";
+
+/* Spoken phrases (%@ = value) */
+"speak_name" = "Medicine: %@.";
+"speak_name_uncertain" = "This might be %@. Please check.";
+"speak_name_unknown" = "I could not read the medicine name reliably.";
+"speak_strength" = "Strength: %@.";
+"speak_strength_uncertain" = "Strength may be %@. Please check.";
+"speak_expiry" = "Expiry date: %@.";
+"speak_expiry_uncertain" = "Expiry may be %@. Please check.";
+"speak_expired" = "Warning. This medicine expired in %@. Do not use it.";
+
+/* Cabinet */
+"cabinet_title" = "My Cabinet";
+"search_prompt" = "Search medicines";
+"voice_search" = "Search by voice";
+"listening" = "Listening";
+"cabinet_empty" = "Your cabinet is empty";
+"cabinet_empty_hint" = "Read a medicine and save it to see it here.";
+"expired_badge" = "Expired";
+
+/* Medicine detail */
+"edit" = "Edit";
+"read_aloud" = "Read aloud";
+"a11y_read_aloud_hint" = "Speaks the medicine name and what it is used for.";
+"reminders_title" = "Reminders";
+"no_reminders" = "No reminders set.";
+"add_reminder" = "Add a reminder";
+"delete_confirm" = "Delete this medicine and its reminders?";
+"delete" = "Delete";
+"delete_medicine" = "Delete medicine";
+"about_medicine" = "About this medicine";
+"more_details" = "More details";
+"edit_medicine" = "Edit medicine";
+"has_expiry" = "Has an expiry date";
+
+/* Reminder edit */
+"reminder_times" = "Times";
+"reminder_time" = "Time";
+"add_time" = "Add another time";
+"reminder_frequency" = "How often";
+"frequency_daily" = "Every day";
+"frequency_specific" = "Chosen days";
+"reminder_active" = "Reminder on";
+"reminder_inactive" = "Reminder off";
+"reminder_critical" = "Important dose";
+"reminder_critical_note" = "Marking a dose important helps caregivers be alerted if it is missed (coming soon).";
+"new_reminder" = "New reminder";
+"edit_reminder" = "Edit reminder";
+"selected" = "Selected";
+"not_selected" = "Not selected";
+"a11y_edit_reminder_hint" = "Double tap to edit this reminder.";
+
+/* Reminders overview */
+"reminders_tab" = "Reminders";
+"no_reminders_yet" = "No reminders yet";
+"no_reminders_hint" = "Open a medicine in your cabinet to add a reminder.";
+
+/* Forms */
+"form_tablet" = "Tablet";
+"form_capsule" = "Capsule";
+"form_syrup" = "Syrup";
+"form_injection" = "Injection";
+"form_drops" = "Drops";
+"form_cream" = "Cream";
+"form_inhaler" = "Inhaler";
+"form_other" = "Other";
+
+/* Onboarding */
+"welcome_title" = "Welcome to MedRead";
+"welcome_subtitle" = "Point your camera at a medicine and hear what it is, what it's for, and when to take it.";
+"welcome_spoken" = "Welcome to MedRead.";
+"choose_language" = "Choose your language";
+"get_started" = "Get started";
+
+/* Settings */
+"settings_title" = "Settings";
+"settings_language" = "Language";
+"settings_speech" = "Voice";
+"speech_rate" = "Speaking speed";
+"speech_sample" = "This is how I will read your medicines.";
+"test_voice" = "Test the voice";
+"settings_textsize" = "Text size";
+"textsize_system" = "System";
+"textsize_large" = "Large";
+"textsize_extraLarge" = "Extra large";
+"settings_about" = "About & safety";
+
+/* General */
+"cancel" = "Cancel";
+"save" = "Save";
+
+/* Notifications (follow device language) */
+"notif_action_taken" = "Mark taken";
+"notif_action_snooze" = "Snooze 10 min";
+"notif_action_skip" = "Skip";
+"notif_body" = "Time to take your medicine (%@).";
+"notif_body_plain" = "Time to take your medicine.";

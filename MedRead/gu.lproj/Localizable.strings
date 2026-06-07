@@ -1,0 +1,152 @@
+/* MedRead — ગુજરાતી (Gujarati) */
+
+/* Tabs */
+"tab_read" = "વાંચો";
+"tab_cabinet" = "કબાટ";
+"tab_reminders" = "યાદ-અપાવણી";
+"tab_settings" = "સેટિંગ";
+
+/* Disclaimer / privacy */
+"not_medical_advice_disclaimer" = "આ તબીબી સલાહ નથી અને ડૉક્ટર કે ફાર્માસિસ્ટનો વિકલ્પ નથી. હંમેશાં નિષ્ણાત પાસે ખાતરી કરો.";
+"privacy_note" = "તમારા ફોટા, દવાઓ અને યાદ-અપાવણીઓ તમારા ફોનમાં જ રહે છે. MedRead સંપૂર્ણ ઑફલાઇન કામ કરે છે.";
+"sample_data_note" = "બતાવેલી દવા માહિતી માત્ર નમૂનો (ડેમો) ડેટા છે. વિશ્વાસ કરતા પહેલાં અધિકૃત સ્રોત વડે બદલો.";
+
+/* Reading — scan */
+"scan_instruction" = "દવા તરફ કૅમેરા રાખો અને ગમે ત્યાં ટૅપ કરો";
+"a11y_capture" = "દવા વાંચો";
+"a11y_capture_hint" = "દવાનો ફોટો લઈને મોટેથી વાંચવા માટે બે વાર ટૅપ કરો.";
+"reading_label" = "વાંચી રહ્યા છીએ…";
+"camera_unavailable" = "આ ઉપકરણ પર કૅમેરા ઉપલબ્ધ નથી.";
+"camera_denied" = "દવા વાંચવા માટે MedRead ને કૅમેરાની પરવાનગી જોઈએ. કૃપા કરી સેટિંગમાં પરવાનગી આપો.";
+"open_settings" = "સેટિંગ ખોલો";
+"try_again" = "ફરી પ્રયાસ કરો";
+"error_capture" = "ફોટો લઈ શકાયો નહીં. કૃપા કરી ફરી પ્રયાસ કરો.";
+"error_no_text" = "વાંચી શકાય તેવો કોઈ લખાણ મળ્યો નહીં. નજીક જાઓ, હાથ સ્થિર રાખો અને સારા પ્રકાશમાં ફરી પ્રયાસ કરો.";
+
+/* Reading — fields */
+"field_name" = "દવા";
+"field_name_unknown" = "નામ વાંચી શકાયું નહીં";
+"field_salt" = "સક્રિય ઘટક";
+"field_strength" = "માત્રા";
+"field_expiry" = "સમાપ્તિ તારીખ";
+"field_expired" = "સમય સમાપ્ત";
+"field_batch" = "બૅચ નંબર";
+"field_manufacturer" = "ઉત્પાદક";
+"field_form" = "સ્વરૂપ";
+"field_notes" = "નોંધ";
+
+/* Confidence */
+"confidence_uncertain" = "ચોક્કસ નથી";
+"confidence_uncertain_note" = "બરાબર વાંચી શકાયું નથી — કૃપા કરી ધ્યાનથી તપાસો.";
+
+/* Uses */
+"uses_title" = "આ શેના માટે વપરાય છે";
+"source_label" = "સ્રોત:";
+"sample_data_badge" = "નમૂનો ડેટા";
+"uses_unknown" = "આ દવા માટે હાલ કોઈ માહિતી ઉપલબ્ધ નથી.";
+"side_effects_title" = "સામાન્ય આડઅસરો";
+"therapeutic_class" = "પ્રકાર";
+
+/* Result actions */
+"repeat_reading" = "ફરી વાંચો";
+"save_to_cabinet" = "કબાટમાં સાચવો";
+"saved_confirmation" = "સાચવાયું";
+"set_a_reminder" = "યાદ-અપાવણી સેટ કરો";
+"scan_again" = "ફરી સ્કૅન કરો";
+
+/* Spoken phrases (%@ = value) */
+"speak_name" = "દવા: %@.";
+"speak_name_uncertain" = "આ કદાચ %@ છે. કૃપા કરી તપાસો.";
+"speak_name_unknown" = "હું દવાનું નામ બરાબર વાંચી શક્યો નહીં.";
+"speak_strength" = "માત્રા: %@.";
+"speak_strength_uncertain" = "માત્રા કદાચ %@ છે. કૃપા કરી તપાસો.";
+"speak_expiry" = "સમાપ્તિ તારીખ: %@.";
+"speak_expiry_uncertain" = "સમાપ્તિ તારીખ કદાચ %@ છે. કૃપા કરી તપાસો.";
+"speak_expired" = "ચેતવણી. આ દવા %@ માં સમાપ્ત થઈ ગઈ છે. તેનો ઉપયોગ કરશો નહીં.";
+
+/* Cabinet */
+"cabinet_title" = "મારું કબાટ";
+"search_prompt" = "દવાઓ શોધો";
+"voice_search" = "બોલીને શોધો";
+"listening" = "સાંભળી રહ્યા છીએ";
+"cabinet_empty" = "તમારું કબાટ ખાલી છે";
+"cabinet_empty_hint" = "કોઈ દવા વાંચીને સાચવો જેથી તે અહીં દેખાય.";
+"expired_badge" = "સમય સમાપ્ત";
+
+/* Medicine detail */
+"edit" = "સંપાદિત કરો";
+"read_aloud" = "મોટેથી વાંચો";
+"a11y_read_aloud_hint" = "દવાનું નામ અને ઉપયોગ બોલીને કહે છે.";
+"reminders_title" = "યાદ-અપાવણીઓ";
+"no_reminders" = "કોઈ યાદ-અપાવણી સેટ નથી.";
+"add_reminder" = "યાદ-અપાવણી ઉમેરો";
+"delete_confirm" = "આ દવા અને તેની યાદ-અપાવણીઓ કાઢી નાખવી?";
+"delete" = "કાઢી નાખો";
+"delete_medicine" = "દવા કાઢી નાખો";
+"about_medicine" = "આ દવા વિશે";
+"more_details" = "વધુ વિગતો";
+"edit_medicine" = "દવા સંપાદિત કરો";
+"has_expiry" = "સમાપ્તિ તારીખ છે";
+
+/* Reminder edit */
+"reminder_times" = "સમય";
+"reminder_time" = "સમય";
+"add_time" = "બીજો સમય ઉમેરો";
+"reminder_frequency" = "કેટલી વાર";
+"frequency_daily" = "દરરોજ";
+"frequency_specific" = "પસંદ કરેલા દિવસો";
+"reminder_active" = "યાદ-અપાવણી ચાલુ";
+"reminder_inactive" = "યાદ-અપાવણી બંધ";
+"reminder_critical" = "મહત્વની માત્રા";
+"reminder_critical_note" = "માત્રાને મહત્વની ગણાવવાથી તે ચૂકી જાય ત્યારે સંભાળ રાખનારને જાણ થઈ શકશે (ટૂંક સમયમાં).";
+"new_reminder" = "નવી યાદ-અપાવણી";
+"edit_reminder" = "યાદ-અપાવણી સંપાદિત કરો";
+"selected" = "પસંદ કરેલ";
+"not_selected" = "પસંદ નથી";
+"a11y_edit_reminder_hint" = "આ યાદ-અપાવણી સંપાદિત કરવા બે વાર ટૅપ કરો.";
+
+/* Reminders overview */
+"reminders_tab" = "યાદ-અપાવણીઓ";
+"no_reminders_yet" = "હજુ કોઈ યાદ-અપાવણી નથી";
+"no_reminders_hint" = "યાદ-અપાવણી ઉમેરવા કબાટમાં કોઈ દવા ખોલો.";
+
+/* Forms */
+"form_tablet" = "ગોળી";
+"form_capsule" = "કૅપ્સ્યૂલ";
+"form_syrup" = "સિરપ";
+"form_injection" = "ઇન્જેક્શન";
+"form_drops" = "ટીપાં";
+"form_cream" = "ક્રીમ";
+"form_inhaler" = "ઇન્હેલર";
+"form_other" = "અન્ય";
+
+/* Onboarding */
+"welcome_title" = "MedRead માં આપનું સ્વાગત છે";
+"welcome_subtitle" = "કૅમેરા દવા તરફ રાખો અને સાંભળો કે તે શું છે, શેના માટે છે અને ક્યારે લેવી.";
+"welcome_spoken" = "MedRead માં આપનું સ્વાગત છે.";
+"choose_language" = "તમારી ભાષા પસંદ કરો";
+"get_started" = "શરૂ કરો";
+
+/* Settings */
+"settings_title" = "સેટિંગ";
+"settings_language" = "ભાષા";
+"settings_speech" = "અવાજ";
+"speech_rate" = "બોલવાની ઝડપ";
+"speech_sample" = "હું તમારી દવાઓ આ રીતે વાંચીશ.";
+"test_voice" = "અવાજ ચકાસો";
+"settings_textsize" = "લખાણનું કદ";
+"textsize_system" = "સિસ્ટમ";
+"textsize_large" = "મોટું";
+"textsize_extraLarge" = "ખૂબ મોટું";
+"settings_about" = "માહિતી અને સલામતી";
+
+/* General */
+"cancel" = "રદ કરો";
+"save" = "સાચવો";
+
+/* Notifications (follow device language) */
+"notif_action_taken" = "લઈ લીધી";
+"notif_action_snooze" = "10 મિનિટ પછી";
+"notif_action_skip" = "છોડો";
+"notif_body" = "તમારી દવા લેવાનો સમય (%@).";
+"notif_body_plain" = "તમારી દવા લેવાનો સમય.";
